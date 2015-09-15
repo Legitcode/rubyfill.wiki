@@ -1,8 +1,8 @@
 ##Methods
 
-1. compact
-2. select
-3. include
+1. [compact](https://github.com/Legitcode/rubyfill/wiki/Arrays#compact)
+2. [select](https://github.com/Legitcode/rubyfill/wiki/Arrays#select)
+3. [include](https://github.com/Legitcode/rubyfill/wiki/Arrays#include)
 
 ###compact
 
