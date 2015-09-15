@@ -1,1 +1,3 @@
-Welcome to the rubyfill wiki!
+##Types
+
+####[Arrays](https://github.com/Legitcode/rubyfill/wiki/Arrays)
