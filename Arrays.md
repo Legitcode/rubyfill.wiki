@@ -4,6 +4,8 @@
 2. [select](https://github.com/Legitcode/rubyfill/wiki/Arrays#select)
 3. [include](https://github.com/Legitcode/rubyfill/wiki/Arrays#include)
 4. [flatten](https://github.com/Legitcode/rubyfill/wiki/Arrays#flatten)
+5. [any](https://github.com/Legitcode/rubyfill/wiki/Arrays#any)
+6. [empty](https://github.com/Legitcode/rubyfill/wiki/Arrays#empty)
 
 ###compact
 
@@ -38,4 +40,32 @@ Flattens a deeply nested array of arrays
 [1, [2, 3, [4, 5, 6]]].flatten;
 
 -> [1, 2, 3, 4, 5, 6]
+```
+
+###any
+
+Returns true if an array is not empty
+```js
+[1].any
+-> true
+
+[].any
+-> false
+
+[null, undefined, ""].any
+-> false
+```
+
+###empty
+
+Returns true if an array is empty (or if it only contains null, undefined, or empty strings)
+```js
+[].empty
+-> true
+
+[1].empty
+-> false
+
+[null, "", undefined].empty
+-> true
 ```
