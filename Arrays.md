@@ -3,6 +3,7 @@
 1. [compact](https://github.com/Legitcode/rubyfill/wiki/Arrays#compact)
 2. [select](https://github.com/Legitcode/rubyfill/wiki/Arrays#select)
 3. [include](https://github.com/Legitcode/rubyfill/wiki/Arrays#include)
+4. [flatten](https://github.com/Legitcode/rubyfill/wiki/Arrays#flatten)
 
 ###compact
 
@@ -21,11 +22,20 @@ Returns a new array of all values for which the predicate returns true
 -> [2, 4]
 ```
 
-##include
+###include
 
 Returns true if value is in array, otherwise returns false.
 ```js
 [1, 2, 3, 4, 5].include(4);
 
 -> true
+```
+
+###flatten
+
+Flattens a deeply nested array of arrays
+```js
+[1, [2, 3, [4, 5, 6]]].flatten;
+
+-> [1, 2, 3, 4, 5, 6]
 ```
