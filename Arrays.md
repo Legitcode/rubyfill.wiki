@@ -19,7 +19,7 @@ Removes all undefined, null, or empty strings from an array
 
 Returns a new array of all values for which the predicate returns true
 ```js
-[1, 2, 3, 4, 5].select(value => value === 2);
+[1, 2, 3, 4, 5].select(value => value % 2 === 0);
 
 -> [2, 4]
 ```
