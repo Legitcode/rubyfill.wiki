@@ -17,7 +17,7 @@ capitalizes the whole string
 ~~~
 
 ##downcase
-lowercases the whole string
+returns a lowercase string
 ~~~js
 "TEST".downcase -> "test"
 ~~~
