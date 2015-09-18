@@ -10,3 +10,15 @@ counts length of string
 "test".count -> 4
 ~~~
 
+##upcase
+capitalizes the whole string
+~~~js
+"test".upcase -> "TEST"
+~~~
+
+##downcase
+lowercases the whole string
+~~~js
+"TEST".downcase -> "test"
+~~~
+
