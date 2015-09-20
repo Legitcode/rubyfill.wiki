@@ -1,6 +1,6 @@
 ##map
 
-loops through an object and return a array
+loops through an object and returns an array
 
 ```js
 var object = {name: 'zach', full: 'jed'}
