@@ -6,6 +6,8 @@
 4. [flatten](https://github.com/Legitcode/rubyfill/wiki/Arrays#flatten)
 5. [any](https://github.com/Legitcode/rubyfill/wiki/Arrays#any)
 6. [empty](https://github.com/Legitcode/rubyfill/wiki/Arrays#empty)
+7. [first](https://github.com/Legitcode/rubyfill/wiki/Arrays#first)
+8. [last](https://github.com/Legitcode/rubyfill/wiki/Arrays#last)
 
 ###compact
 
@@ -68,4 +70,26 @@ Returns true if an array is empty (or if it only contains null, undefined, or em
 
 [null, "", undefined].empty
 -> true
+```
+
+###first
+
+Gets first x items from an array
+
+```js
+var array = ["t", "e", "s", "t"];
+array.first() // -> ['t']
+array.first(2) // -> ['t', 'e']
+
+```
+
+###last
+
+Gets last x items from an array
+
+```js
+var array = [1,2,3,4];
+array.last() // -> [4]
+array.first(2) // -> [3,4]
+
 ```
