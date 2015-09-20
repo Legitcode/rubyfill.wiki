@@ -1,5 +1,7 @@
 ##map
 
+loops through an object and return a array
+
 ```js
 var object = {name: 'zach', full: 'jed'}
 var result = object.map(value => {
@@ -9,6 +11,8 @@ var result = object.map(value => {
 ```
 
 ##blank
+
+check if an object is empty
 
 ```js
 var obj = {};
