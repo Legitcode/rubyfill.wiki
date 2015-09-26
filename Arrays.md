@@ -8,6 +8,7 @@
 6. [empty](https://github.com/Legitcode/rubyfill/wiki/Arrays#empty)
 7. [first](https://github.com/Legitcode/rubyfill/wiki/Arrays#first)
 8. [last](https://github.com/Legitcode/rubyfill/wiki/Arrays#last)
+9. [find](https://github.com/Legitcode/rubyfill/wiki/Arrays#find)
 
 ###compact
 
@@ -92,4 +93,16 @@ var array = [1,2,3,4];
 array.last() // -> [4]
 array.first(2) // -> [3,4]
 
+```
+
+###find
+
+Finds the first value in array for which the predicate returns true, otherwise returns undefined
+
+```js
+[1, 2, 3, 4].find((value) => v === 3)
+-> 3
+
+[1, 2, 3, 4].find((value) => v === 9)
+-> undefined
 ```
