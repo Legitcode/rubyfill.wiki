@@ -1,4 +1,5 @@
 ##map
+**This has been removed from version 0.0.5 because of errors with React**
 
 loops through an object and returns an array
 
